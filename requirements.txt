@@ -1,0 +1,8 @@
+Flask
+flask-cors
+pymongo
+pandas
+numpy
+scikit-learn
+certifi
+joblib

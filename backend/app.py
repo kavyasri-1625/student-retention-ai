@@ -258,7 +258,6 @@ def upload_csv():
         doc['password'] = 'student123'
         students_col.insert_one(doc)
         imported += 1
-    return jsonify({'status':'success','imported':imported})
+        return jsonify({'status':'success','imported':imported})
 
-if __name__ == '__main__':
-    app.run(debug=True, port=5000)
+app=app
